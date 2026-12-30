@@ -1,0 +1,175 @@
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-color: #f4f6fb;
+    color: #222;
+    padding: 30px;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    color: #253858;
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin: 25px 0 15px;
+    color: #253858;
+}
+
+/* Statistics section */
+#statistics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.stat-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.stat-card span {
+    color: #777;
+    font-size: 14px;
+}
+
+.stat-card h2 {
+    font-size: 30px;
+    color: #2563eb;
+    margin-top: 10px;
+}
+
+/* Application form */
+#applicationForm {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+#applicationForm label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+#applicationForm input,
+#applicationForm select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+#applicationForm button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    grid-column: 1 / -1;
+}
+
+#applicationForm button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Search and filter */
+#searchJob,
+#filterStatus {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    margin: 5px 10px 20px 0;
+    background-color: white;
+    font-size: 14px;
+}
+
+#searchJob {
+    width: 60%;
+}
+
+/* Application cards */
+#applicationList {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.application-card {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    border-left: 4px solid #2563eb;
+}
+
+.application-card h3 {
+    margin-bottom: 12px;
+    color: #253858;
+}
+
+.application-card p {
+    margin-bottom: 10px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Card buttons */
+.application-card button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    margin: 8px 7px 0 0;
+}
+
+.delete-btn {
+    background-color: #dc2626;
+}
+
+.edit-btn {
+    background-color: #2563eb;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    #statistics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #applicationList {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 15px;
+    }
+
+    #applicationForm {
+        grid-template-columns: 1fr;
+    }
+
+    #applicationList {
+        grid-template-columns: 1fr;
+    }
+}
